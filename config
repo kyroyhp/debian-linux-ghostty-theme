@@ -1,0 +1,43 @@
+# ~/.config/ghostty/config
+# Debian Dark — Ghostty Theme
+
+# Main colors
+background = #101014
+foreground = #D8D5DA
+selection-background = #3B2630
+selection-foreground = #FFFFFF
+cursor-color = #D70751
+cursor-text = #101014
+
+# Normal colors
+palette = 0=#17171C
+palette = 1=#D70751
+palette = 2=#70B77E
+palette = 3=#D6B56D
+palette = 4=#729FCF
+palette = 5=#B18BCB
+palette = 6=#65B8B5
+palette = 7=#C9C6CC
+
+# Bright colors
+palette = 8=#62616B
+palette = 9=#F04478
+palette = 10=#8AD69A
+palette = 11=#EBD18A
+palette = 12=#91BFF0
+palette = 13=#C7A5E3
+palette = 14=#83D5D0
+palette = 15=#F2EFF4
+
+# Font
+font-family = "Iosevka Term"
+font-size = 14
+
+# Window
+window-padding-x = 12
+window-padding-y = 10
+window-decoration = server
+
+# Cursor
+cursor-style = block
+shell-integration-features = no-cursor
